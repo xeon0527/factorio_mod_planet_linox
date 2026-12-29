@@ -5,7 +5,7 @@ data:extend {
     type = "technology",
     name = "linox-technology_laboratory-database",
     order = "linox",
-    icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/laboratory-database.png", 500),
+    icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/laboratory-database.png", 256),
     prerequisites = {"linox-technology_exploring-linox-landing-site"},
     research_trigger = {
       type = "scripted",

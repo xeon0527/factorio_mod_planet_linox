@@ -1,4 +1,21 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.9.0
+Date: 30. 12. 2026
+  Minor Features:
+    - More intuitive construction restrictions have been implemented using Collision Layers.
+    - Performance of some event processing has been improved.
+    - Added tips and tricks for handling example malfunctions.
+
+  Changes:
+    - A Linox icon has been added to the icons for the Fluid Elevator and Cargo Elevator.
+    - Some AI-generated images have been replaced. Thanks to "Alaine Moivurg" and "Talandar."
+
+  Bugfixes:
+    - Fixed an issue where placement restrictions for certain buildings were not functioning correctly.
+    - Issues with Turbo Pump performance have been fixed.
+    - An issue that allowed certain Oxide and Powder items to be recycled has been fixed.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.8.12
 Date: 11. 11. 2026
   Changes:

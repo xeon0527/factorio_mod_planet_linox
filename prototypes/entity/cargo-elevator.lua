@@ -1,8 +1,11 @@
+local util_icon = require("scripts.util.icon")
 
 local ref_belt = data.raw["underground-belt"]["turbo-underground-belt"];
 
 local entity = table.deepcopy(data.raw["linked-belt"]["linked-belt"]);
 entity.name = "linox-building_cargo-elevator";
+entity.icon = nil
+entity.icons = util_icon.recipe_icon_linox("__base__/graphics/icons/linked-belt.png", 64)
 entity.hidden = false;
 entity.minable.result = "linox-building_cargo-elevator";
 entity.fast_replaceable_group = "transport-belt";
@@ -20,22 +23,16 @@ entity.tile_buildability_rules = {
   }
 }
 
-data:extend{ entity, }
-
-
-
 local item = table.deepcopy(data.raw["item"]["linked-belt"])
 item.name = "linox-building_cargo-elevator"
+item.icon = nil
+item.icons = util_icon.recipe_icon_linox("__base__/graphics/icons/linked-belt.png", 64)
 item.subgroup = "belt"
 item.color_hint = { text = "5" }
 item.order = "b[underground-belt]-e[cargo-elevator]"
 item.place_result = "linox-building_cargo-elevator"
 item.default_import_location = "linox-planet_linox"
 item.weight = 10 * tons
-
-data:extend { item, }
-
-
 
 local recipe = {
   type = "recipe",
@@ -53,4 +50,4 @@ local recipe = {
   results = {{type="item", name="linox-building_cargo-elevator", amount=2}}
 }
 
-data:extend { recipe, }
+data:extend { entity, item, recipe, }

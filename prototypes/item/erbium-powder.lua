@@ -34,6 +34,7 @@ data:extend {
       {type = "item", name = "erbium-powder", amount = 1},
     },
     allow_productivity = true,
+    auto_recycle = false,
 
     surface_conditions = __LINOX_SURFACE_CONDITION__,
   }

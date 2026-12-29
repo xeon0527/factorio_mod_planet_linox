@@ -129,8 +129,17 @@ end
 
 UTIL_create_event_handler(defines.events.on_player_mined_entity,  __on_destroy_entity);
 UTIL_create_event_handler(defines.events.on_robot_mined_entity,   __on_destroy_entity);
-UTIL_create_event_handler(defines.events.on_entity_died,          __on_destroy_entity);
+--UTIL_create_event_handler(defines.events.on_entity_died,          __on_destroy_entity);
+script.on_event(defines.events.on_entity_died, __on_destroy_entity, {
+  {
+    filter = "type",
+    type = "asteroid",
+    mode = "and",
+    invert = true,
+  },
+})
 UTIL_create_event_handler(defines.events.script_raised_destroy,   __on_destroy_entity);
+
 
 local __MODULE__ = {}
 

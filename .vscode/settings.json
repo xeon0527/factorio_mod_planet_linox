@@ -1,26 +1,8 @@
 {
   "factorio.versions": [
     {
-      "name": "factorio_linox",
-      "factorioPath": "c:\\factorio_linox\\bin\\x64\\factorio.exe"
+      "name": "factorio",
+      "factorioPath": "d:\\factorio_project\\_client\\bin\\x64\\factorio.exe",
     },
-  ],
-  "Lua.workspace.checkThirdParty": "ApplyInMemory",
-  "Lua.diagnostics.globals": [
-    "out_of_map_tile_type_names",
-    "circuit_connector_definitions",
-    "default_circuit_wire_max_distance",
-    "pipecoverspictures",
-    "universal_connector_template",
-    "PlanetsLib"
-  ],
-  "Lua.diagnostics.disable": [
-    "different-requires",
-    "missing-fields",
-    "assign-type-mismatch",
-    "param-type-mismatch"
-  ],
-  "Lua.workspace.userThirdParty": [
-    "c:\\Users\\axzs3\\AppData\\Roaming\\Code\\User\\workspaceStorage\\87c52e0a7b669f8961489fcc5d687b55\\justarandomgeek.factoriomod-debug\\sumneko-3rd"
   ],
 }

@@ -9,9 +9,9 @@
     },
     "workspace": {
         "library": [
-            "c:\\Users\\axzs3\\AppData\\Roaming\\Code\\User\\workspaceStorage\\87c52e0a7b669f8961489fcc5d687b55\\justarandomgeek.factoriomod-debug\\emmylua\\factorio\\library",
+            "c:\\Users\\axzs3\\AppData\\Roaming\\Code\\User\\workspaceStorage\\77f3e7aae891995fd04b4b6662660c90\\justarandomgeek.factoriomod-debug\\emmylua\\factorio\\library",
             {
-                "path": "c:\\factorio_linox\\data",
+                "path": "d:\\factorio_project\\_client\\data",
                 "ignoreDir": [
                     "core/lualib/event_handler.lua",
                     "core/lualib/crash-site.lua",

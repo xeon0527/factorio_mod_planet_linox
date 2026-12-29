@@ -106,9 +106,90 @@ local function _SETTINGS_enable_science_pack()
   end
 end
 
+local function _apply_tile_collision(allow_types, collision_layer_name)
+  local allow_type_set = {}
+  for _, type_name in pairs(allow_types) do allow_type_set[type_name] = true end
+
+  for type_name in pairs(defines.prototypes.entity) do
+    if not allow_type_set[type_name] then
+      for _, entity in pairs(data.raw[type_name] or {}) do
+        local flags = {}
+        for _, flag in pairs(entity.flags or {}) do flags[flag] = true end
+        if flags["player-creation"] and entity.collision_box then
+          local rules = entity.tile_buildability_rules
+
+          if rules and #rules > 0 then
+            for _, rule in pairs(rules) do
+              rule.colliding_tiles = rule.colliding_tiles or { layers = {} }
+              rule.colliding_tiles.layers[collision_layer_name] = true
+            end
+          else
+            entity.tile_buildability_rules = {
+              {
+                area = table.deepcopy(entity.collision_box),
+                colliding_tiles = { layers = { [collision_layer_name] = true }, },
+              },
+            }
+          end
+        end
+      end
+    end
+  end
+end
+
+local function _remove_tile_collision(entity_prototype, collision_layer_name)
+  local _entity_prototype = entity_prototype
+  local tbr = _entity_prototype.tile_buildability_rules
+  if tbr and #tbr > 0 then
+    for _, rule in pairs(tbr) do
+      if rule.colliding_tiles and rule.colliding_tiles.layers then
+        rule.colliding_tiles.layers[collision_layer_name] = nil
+      end
+    end
+  end
+  _entity_prototype.tile_buildability_rules = tbr
+end
+local function _generate_tile_collision()
+  _apply_tile_collision(
+    {
+      "inserter", "loader-1x1", "loader", "splitter", "lane-splitter",
+      "transport-belt", "underground-belt", "lamp", "constant-combinator", "arithmetic-combinator", "decider-combinator", "power-switch",
+      "programmable-speaker", "selector-combinator", "display-panel", "pipe", "pipe-to-ground", "pump", "offshore-pump", "electric-pole",
+      "construction-robot", "logistic-robot", "solar-panel", "linked-belt",
+    }, "linox-collision-layer_weak-platform")
+
+  _apply_tile_collision(
+    {
+      "inserter", "loader-1x1", "loader", "splitter", "lane-splitter",
+      "transport-belt", "underground-belt", "lamp", "constant-combinator", "arithmetic-combinator", "decider-combinator", "power-switch",
+      "programmable-speaker", "selector-combinator", "display-panel", "pipe", "pipe-to-ground", "pump", "electric-pole",
+      "construction-robot", "logistic-robot", "solar-panel", "linked-belt",
+    }, "linox-collision-layer_corridor")
+
+  _apply_tile_collision(
+    {
+      "inserter", "loader-1x1", "loader", "splitter", "lane-splitter",
+      "transport-belt", "underground-belt", "lamp", "constant-combinator", "arithmetic-combinator", "decider-combinator", "power-switch",
+      "programmable-speaker", "selector-combinator", "display-panel", "pipe", "pipe-to-ground", "pump", "electric-pole",
+      "construction-robot", "logistic-robot", "solar-panel", "linked-belt", "container", "storage-tank", "radar", "accumulator"
+    }, "linox-collision-layer_strong-platform")
+
+  _remove_tile_collision(data.raw["roboport"]["linox-building_core-roboport"], "linox-collision-layer_strong-platform")
+
+  if mods["compaktcircuit"] then
+    _remove_tile_collision(data.raw["simple-entity-with-owner"]["compaktcircuit-processor"], "linox-collision-layer_strong-platform")
+    _remove_tile_collision(data.raw["simple-entity-with-owner"]["compaktcircuit-processor_1x1"], "linox-collision-layer_strong-platform")
+  end
+
+  if mods["Planet-Hopper"] and settings.startup["linox-settings_allow-hopper-launcher"].value then
+    _remove_tile_collision(data.raw["rocket-silo"]["planet-hopper-launcher"], "linox-collision-layer_weak-platform")
+  end
+end
+
 
 _generate_outlet_recipe()
 _SETTINGS_enable_science_pack()
+_generate_tile_collision()
 
 data.raw["lab"]["linox-building_linox-supercomputer"].inputs =
 {

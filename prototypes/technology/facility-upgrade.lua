@@ -5,7 +5,7 @@ data:extend {
     type = "technology",
     name = "linox-technology_facility-upgrade",
     order = "linox",
-    icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/facility-upgrade.png", 500),
+    icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/facility-upgrade.png", 256),
     prerequisites = {"linox-technology_exploring-linox-landing-site"},
     research_trigger = {
       type = "scripted",
@@ -27,7 +27,7 @@ data:extend {
       type = "technology",
       name = "linox-technology_facility-factoryizing",
       order = "linox",
-      icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/facility-factoryizing.png", 512),
+      icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/facility-factoryizing.png", 256),
       prerequisites = {"linox-technology_facility-upgrade"},
       research_trigger = {
         type = "scripted",
@@ -38,7 +38,7 @@ data:extend {
         type = "technology",
         name = "linox-technology_expanding-factory-1",
         order = "linox",
-        icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/expanding-factory.png", 500),
+        icons = util_icon.technology_icon_script_research("__linox__/graphics/technology/expanding-factory.png", 256),
         prerequisites = {
           "linox-technology_facility-factoryizing"
         },
@@ -53,7 +53,7 @@ data:extend {
           name = "linox-technology_expanding-factory-2",
           order = "linox",
           icon = "__linox__/graphics/technology/expanding-factory.png",
-          icon_size = 500,
+          icon_size = 256,
           prerequisites = {
             "linox-technology_expanding-factory-1"
           },
@@ -74,7 +74,7 @@ data:extend {
             name = "linox-technology_expanding-factory-3",
             order = "linox",
             icon = "__linox__/graphics/technology/expanding-factory.png",
-            icon_size = 500,
+            icon_size = 256,
             prerequisites = {
               "linox-technology_expanding-factory-2",
             },
@@ -95,7 +95,7 @@ data:extend {
             name = "linox-technology_expanding-factory-4",
             order = "linox",
             icon = "__linox__/graphics/technology/expanding-factory.png",
-            icon_size = 500,
+            icon_size = 256,
             prerequisites = {
               "linox-technology_expanding-factory-3",
               "linox-technology_samarium-data-card",
@@ -121,7 +121,7 @@ data:extend {
             name = "linox-technology_expanding-factory-5",
             order = "linox",
             icon = "__linox__/graphics/technology/expanding-factory.png",
-            icon_size = 500,
+            icon_size = 256,
             prerequisites = {
               "linox-technology_expanding-factory-4",
             },
@@ -145,7 +145,7 @@ data:extend {
             name = "linox-technology_expanding-factory-6",
             order = "linox",
             icon = "__linox__/graphics/technology/expanding-factory.png",
-            icon_size = 500,
+            icon_size = 256,
             prerequisites = {
               "linox-technology_expanding-factory-5",
             },
@@ -169,7 +169,7 @@ data:extend {
             name = "linox-technology_expanding-factory-7",
             order = "linox",
             icon = "__linox__/graphics/technology/expanding-factory.png",
-            icon_size = 500,
+            icon_size = 256,
             prerequisites = {
               "linox-technology_expanding-factory-6",
             },

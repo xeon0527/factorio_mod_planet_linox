@@ -64,11 +64,12 @@ local __MODULE__ = {
     }
   end,
 
-  recipe_icon_linox = function(recipe_icon, size)
+  recipe_icon_linox = function(recipe_icon, size, tint)
     return {
       {
         icon = recipe_icon,
         icon_size = size,
+        tint = tint,
       },
       {
         icon = "__linox__/graphics/icons/planet-linox-64.png",

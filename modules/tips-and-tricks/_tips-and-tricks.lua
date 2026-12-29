@@ -234,6 +234,16 @@ data:extend {
         image = "__linox__/graphics/tips-and-tricks/hover-tips.png",
         dependencies = {"linox-tips-and-tricks_recursive-blueprints"},
       },
+      {
+        type = "tips-and-tricks-item",
+        name = "linox-tips-and-tricks_caution",
+        tag = "[virtual-signal=signal-alert]",
+        category = "linox-tips-and-tricks_category",
+        order = "zagg",
+        indent = 2,
+        image = "__linox__/graphics/tips-and-tricks/caution.png",
+        dependencies = {"linox-tips-and-tricks_recursive-blueprints"},
+      },
   {
     type = "tips-and-tricks-item",
     name = "linox-tips-and-tricks_bad-chest-area-viewer",

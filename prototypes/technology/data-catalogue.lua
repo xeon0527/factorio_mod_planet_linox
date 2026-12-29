@@ -536,7 +536,7 @@ data:extend {
     name = "linox-technology_outer-corridor-open",
     order = "linox",
     icon = "__linox__/graphics/technology/expanding-factory.png",
-    icon_size = 500,
+    icon_size = 256,
     prerequisites = {
       "linox-technology_expanding-factory-7",
     },

@@ -5,46 +5,46 @@ local util_surface = require("scripts.util.surface")
 local __MODULE__ = {};
 
 
-local filter_entity_types = {
-  "inserter", "loader-1x1", "loader", "splitter", "lane-splitter",
-  "transport-belt", "underground-belt", "lamp", "constant-combinator", "arithmetic-combinator", "decider-combinator", "power-switch",
-  "programmable-speaker", "selector-combinator", "display-panel", "pipe", "pipe-to-ground", "pump", "offshore-pump", "electric-pole",
-  "construction-robot", "logistic-robot", "combat-robot", "solar-panel", "linked-belt",
-}
-
-build_filter.add_entity_type("linox-tile_linox-terminal-platform",        filter_entity_types)
-build_filter.add_entity_type("linox-tile_linox-hazard-terminal-platform", filter_entity_types)
-build_filter.add_entity_type("linox-tile_linox-corridor",                 filter_entity_types)
-build_filter.add_entity_type("linox-tile_linox-datacenter",               filter_entity_types)
-
-build_filter.add_entity_name("linox-tile_linox-terminal-platform",        "linox-building_outlet")
-build_filter.add_entity_name("linox-tile_linox-hazard-terminal-platform", "linox-building_outlet")
-build_filter.add_entity_name("linox-tile_linox-terminal-platform",        "linox-special_emergency-escape-shuttle")
-build_filter.add_entity_name("linox-tile_linox-hazard-terminal-platform", "linox-special_emergency-escape-shuttle")
-
-table.insert(filter_entity_types, "container")
-table.insert(filter_entity_types, "logistic-container")
-table.insert(filter_entity_types, "storage-tank")
-table.insert(filter_entity_types, "radar")
---table.insert(filter_entity_types, "proxy-container")
-
-build_filter.add_entity_type("linox-tile_linox-facility-platform",        filter_entity_types)
-build_filter.add_entity_type("linox-tile_linox-hazard-facility-platform", filter_entity_types)
-
-build_filter.add_entity_name("linox-tile_linox-facility-platform",        "linox-building_core-roboport")
-build_filter.add_entity_name("linox-tile_linox-hazard-facility-platform", "linox-building_core-roboport")
-
-if script.active_mods["Planet-Hopper"] and settings.startup["linox-settings_allow-hopper-launcher"].value then
-  build_filter.add_entity_name("linox-tile_linox-terminal-platform",        "planet-hopper-launcher")
-  build_filter.add_entity_name("linox-tile_linox-hazard-terminal-platform", "planet-hopper-launcher")
-end
-
-if script.active_mods["compaktcircuit"] then
-  build_filter.add_entity_name("linox-tile_linox-facility-platform",        "compaktcircuit-processor")
-  build_filter.add_entity_name("linox-tile_linox-facility-platform",        "compaktcircuit-processor_1x1")
-  build_filter.add_entity_name("linox-tile_linox-hazard-facility-platform", "compaktcircuit-processor")
-  build_filter.add_entity_name("linox-tile_linox-hazard-facility-platform", "compaktcircuit-processor_1x1")
-end
+--local filter_entity_types = {
+--  "inserter", "loader-1x1", "loader", "splitter", "lane-splitter",
+--  "transport-belt", "underground-belt", "lamp", "constant-combinator", "arithmetic-combinator", "decider-combinator", "power-switch",
+--  "programmable-speaker", "selector-combinator", "display-panel", "pipe", "pipe-to-ground", "pump", "offshore-pump", "electric-pole",
+--  "construction-robot", "logistic-robot", "combat-robot", "solar-panel", "linked-belt",
+--}
+--
+--build_filter.add_entity_type("linox-tile_linox-terminal-platform",        filter_entity_types)
+--build_filter.add_entity_type("linox-tile_linox-hazard-terminal-platform", filter_entity_types)
+--build_filter.add_entity_type("linox-tile_linox-corridor",                 filter_entity_types)
+--build_filter.add_entity_type("linox-tile_linox-datacenter",               filter_entity_types)
+--
+--build_filter.add_entity_name("linox-tile_linox-terminal-platform",        "linox-building_outlet")
+--build_filter.add_entity_name("linox-tile_linox-hazard-terminal-platform", "linox-building_outlet")
+--build_filter.add_entity_name("linox-tile_linox-terminal-platform",        "linox-special_emergency-escape-shuttle")
+--build_filter.add_entity_name("linox-tile_linox-hazard-terminal-platform", "linox-special_emergency-escape-shuttle")
+--
+--table.insert(filter_entity_types, "container")
+--table.insert(filter_entity_types, "logistic-container")
+--table.insert(filter_entity_types, "storage-tank")
+--table.insert(filter_entity_types, "radar")
+----table.insert(filter_entity_types, "proxy-container")
+--
+--build_filter.add_entity_type("linox-tile_linox-facility-platform",        filter_entity_types)
+--build_filter.add_entity_type("linox-tile_linox-hazard-facility-platform", filter_entity_types)
+--
+--build_filter.add_entity_name("linox-tile_linox-facility-platform",        "linox-building_core-roboport")
+--build_filter.add_entity_name("linox-tile_linox-hazard-facility-platform", "linox-building_core-roboport")
+--
+--if script.active_mods["Planet-Hopper"] and settings.startup["linox-settings_allow-hopper-launcher"].value then
+--  build_filter.add_entity_name("linox-tile_linox-terminal-platform",        "planet-hopper-launcher")
+--  build_filter.add_entity_name("linox-tile_linox-hazard-terminal-platform", "planet-hopper-launcher")
+--end
+--
+--if script.active_mods["compaktcircuit"] then
+--  build_filter.add_entity_name("linox-tile_linox-facility-platform",        "compaktcircuit-processor")
+--  build_filter.add_entity_name("linox-tile_linox-facility-platform",        "compaktcircuit-processor_1x1")
+--  build_filter.add_entity_name("linox-tile_linox-hazard-facility-platform", "compaktcircuit-processor")
+--  build_filter.add_entity_name("linox-tile_linox-hazard-facility-platform", "compaktcircuit-processor_1x1")
+--end
 
 
 -- Linox 건설 제한
@@ -56,16 +56,27 @@ events.create_build_entity_handler(function(event)
     local e_name = event.entity_name
     local tiles = UTIL_get_entity_tiles(event.entity)
 
-    if e_type == "rocket-silo" and e_name ~= "linox-building_advanced-rocket-silo" then
-      if script.active_mods["Planet-Hopper"] and settings.startup["linox-settings_allow-hopper-launcher"].value and e_name == "planet-hopper-launcher" then
-        return true
-      end
-
-      if player then
-        --player.print("리녹스에서는 고급 로켓 사일로만 사용할 수 있습니다.");
-        player.print{"", "[img=virtual-signal.signal-alert] ", {"system.rocket-silo-limit"}}
+    if e_type == "rocket-silo" then
+      if surface_name == __LINOX_SURFACE__.ground then
+        if e_name == "planet-hopper-launcher" then
+          if script.active_mods["Planet-Hopper"] and settings.startup["linox-settings_allow-hopper-launcher"].value then
+            return true
+          elseif player then
+            player.print{"", "[img=virtual-signal.signal-alert] ", {"system.heavy-limit"}}
+          end
+        elseif e_name ~= "linox-building_advanced-rocket-silo" then
+          if player then
+            --player.print("리녹스에서는 고급 로켓 사일로만 사용할 수 있습니다.");
+            player.print{"", "[img=virtual-signal.signal-alert] ", {"system.rocket-silo-limit"}}
+          end
+        else
+          return true
+        end
+      elseif player then
+        player.print{"", "[img=virtual-signal.signal-alert] ", {"system.heavy-limit"}}
       end
       return false
+
     elseif e_name == "linox-building_cargo-elevator" or e_name == "linox-building_fluid-elevator" then
       for _, tile in pairs(tiles) do
         if tile.name ~= "linox-tile_linox-terminal-platform" and tile.name ~= "linox-tile_linox-hazard-terminal-platform" then

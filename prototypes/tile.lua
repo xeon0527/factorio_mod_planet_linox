@@ -172,6 +172,7 @@ tile.variants.material_background = {
   scale = 0.5,
 }
 tile.collision_mask.layers["linox-collision-layer_terminal"] = true
+tile.collision_mask.layers["linox-collision-layer_weak-platform"] = true
 tile.map_color = { 0.07, 0.07, 0.07 }
 tile.tint = { 0.33, 0.33, 0.33 }
 data:extend{tile}
@@ -196,6 +197,7 @@ tile.variants.material_background = {
   scale = 0.5,
 }
 tile.collision_mask.layers["linox-collision-layer_terminal"] = true
+tile.collision_mask.layers["linox-collision-layer_weak-platform"] = true
 tile.map_color = { 0.386, 0.153, 0.121 }
 tile.tint = { 0.66, 0.25, 0.25 }
 data:extend{tile}
@@ -219,6 +221,7 @@ tile.variants.material_background = {
 }
 tile.map_color = { 0.75, 0.75, 1.0 }
 tile.tint = { 0.75, 0.75, 1.0 }
+tile.collision_mask.layers["linox-collision-layer_strong-platform"] = true
 data:extend{tile}
 
 tile = table.deepcopy(data.raw.tile["tutorial-grid"]);
@@ -238,6 +241,7 @@ tile.variants.material_background = {
 }
 tile.map_color = { 1.0, 1.0, 0.75 }
 tile.tint = { 0.75, 0.75, 0}
+tile.collision_mask.layers["linox-collision-layer_strong-platform"] = true
 data:extend{tile}
 
 
@@ -257,7 +261,7 @@ tile.variants.material_background = {
   count = 8,
   scale = 0.5,
 }
-
+tile.collision_mask.layers["linox-collision-layer_corridor"] = true
 data:extend{tile}
 
 
@@ -311,4 +315,5 @@ tile.variants.material_background = {
 }
 tile.map_color = { 0.5, 0.75, 0.5 }
 tile.tint = { 0.8, 1.0, 0.8 }
+tile.collision_mask.layers["linox-collision-layer_weak-platform"] = true
 data:extend{tile}

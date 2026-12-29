@@ -4,7 +4,7 @@ local tint = { 222, 232, 107 }
 local entity = table.deepcopy(data.raw["pump"]["pump"]);
 entity.name = "linox-building_turbo-pump";
 entity.minable.result = "linox-building_turbo-pump";
-entity.fluid_box.volume = 6000 / 60;
+entity.fluid_box.volume = 2000;
 entity.energy_source =
 {
   type = "electric",
@@ -24,7 +24,6 @@ entity.icons = {{
 }};
 
 data:extend { entity };
-
 
 
 local item = table.deepcopy(data.raw.item["pump"])
@@ -63,3 +62,5 @@ local recipe = {
 }
 
 data:extend { recipe, }
+
+data.raw["pump"]["pump"].next_upgrade = "linox-building_turbo-pump"

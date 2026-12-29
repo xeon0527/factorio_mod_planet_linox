@@ -1,4 +1,5 @@
 ---@diagnostic disable: assign-type-mismatch
+local util_icon = require("scripts.util.icon")
 local sounds = require("__base__.prototypes.entity.sounds")
 local hit_effects = require("__base__.prototypes.entity.hit-effects")
 
@@ -8,10 +9,7 @@ data:extend {
   {
     type = "pipe-to-ground",
     name = "linox-building_fluid-elevator",
-    icons = {{
-      icon = "__base__/graphics/icons/pipe-to-ground.png",
-      tint = tint,
-    }},
+    icons = util_icon.recipe_icon_linox("__base__/graphics/icons/pipe-to-ground.png", 64, tint),
     flags = {"placeable-neutral", "player-creation"},
     minable = {mining_time = 0.1, result = "linox-building_fluid-elevator"},
     max_health = 150,
@@ -20,13 +18,13 @@ data:extend {
     --factoriopedia_simulation = simulations.factoriopedia_pipe_to_ground,
     icon_draw_specification = {scale = 0.5},
     fast_replaceable_group = "pipe",
-    collision_box = {{-0.29, -0.29}, {0.29, 0.2}},
+    collision_box = {{-0.29, -0.29}, {0.29, 0.29}},
     selection_box = {{-0.5, -0.5}, {0.5, 0.5}},
     damaged_trigger_effect = hit_effects.entity(),
 
     tile_buildability_rules = {
       {
-        area = {{-0.4, -0.4}, {0.4, 0.4}},
+        area = {{-0.29, -0.29}, {0.29, 0.29}},
         required_tiles = {
           layers = {
             ["linox-collision-layer_terminal"] = true},
@@ -184,10 +182,7 @@ item.stack_size = 10;
 item.default_import_location = "linox-planet_linox";
 item.weight = 10 * tons;
 item.icon = nil;
-item.icons = {{
-  icon = "__base__/graphics/icons/pipe-to-ground.png",
-  tint = tint,
-}};
+item.icons = util_icon.recipe_icon_linox("__base__/graphics/icons/pipe-to-ground.png", 64, tint),
 data:extend { item, }
 
 

@@ -76,7 +76,7 @@ data:extend {
     type = "sprite",
     name = "linox-sprite_expanding-factory",
     filename = "__linox__/graphics/technology/expanding-factory.png",
-    size = 500,
+    size = 256,
   },
 
   {

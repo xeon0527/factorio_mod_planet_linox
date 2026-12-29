@@ -38,6 +38,7 @@ data:extend {
     main_product = "erbium-oxide",
     allow_productivity = true,
     maximum_productivity = 5.0,
+    auto_recycle = false,
 
     surface_conditions = __LINOX_SURFACE_CONDITION__,
   }
