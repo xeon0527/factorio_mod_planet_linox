@@ -82,7 +82,7 @@ ipipe.set_infinity_pipe_filter {
 rbp_example.build_TAT(surface, {0,0})
 
 local stor = surface.find_entities_filtered{name = "storage-chest", position = { 0, 0 }, radius = 25}
-if stor then
+if stor and #stor > 0 then
   stor[1].insert{ name = "chemical-plant", count = 10 }
   stor[1].insert{ name = "pipe", count = 100 }
   stor[1].insert{ name = "speed-module-3", count = 50 }

@@ -171,7 +171,8 @@ local function _generate_tile_collision()
       "inserter", "loader-1x1", "loader", "splitter", "lane-splitter",
       "transport-belt", "underground-belt", "lamp", "constant-combinator", "arithmetic-combinator", "decider-combinator", "power-switch",
       "programmable-speaker", "selector-combinator", "display-panel", "pipe", "pipe-to-ground", "pump", "electric-pole",
-      "construction-robot", "logistic-robot", "solar-panel", "linked-belt", "container", "storage-tank", "radar", "accumulator"
+      "construction-robot", "logistic-robot", "solar-panel", "linked-belt", "container", "storage-tank", "radar", "accumulator",
+      "logistic-container",
     }, "linox-collision-layer_strong-platform")
 
   _remove_tile_collision(data.raw["roboport"]["linox-building_core-roboport"], "linox-collision-layer_strong-platform")

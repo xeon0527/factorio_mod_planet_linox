@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.9.1
+Date: 30. 12. 2026
+  Bugfixes:
+    - Fixed an issue that prevented the placement of logistics containers at the Linox Facility.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.9.0
 Date: 30. 12. 2026
   Minor Features:
