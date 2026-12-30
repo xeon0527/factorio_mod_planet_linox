@@ -13,10 +13,10 @@ entity.energy_source =
 };
 entity.energy_usage = "490kW";
 entity.pumping_speed = 6000 / 60;
-entity.animations.north.tint = tint;
-entity.animations.east.tint = tint;
-entity.animations.south.tint = tint;
-entity.animations.west.tint = tint;
+entity.animations.north.layers[1].tint = tint;
+entity.animations.east.layers[1].tint = tint;
+entity.animations.south.layers[1].tint = tint;
+entity.animations.west.layers[1].tint = tint;
 entity.icon = nil;
 entity.icons = {{
   icon = "__base__/graphics/icons/pump.png",

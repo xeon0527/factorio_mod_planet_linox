@@ -1,4 +1,14 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.9.2
+Date: 30. 12. 2026
+  Changes:
+    - Added the missing changelog entries.
+    - Changed Erbium Beacon and Turbo Pump to inherit the collision masks of their vanilla counterparts.
+
+  Bugfixes:
+    - Fixed an issue where the Turbo Pump was not displaying the correct color.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.9.1
 Date: 30. 12. 2026
   Bugfixes:
@@ -15,6 +25,7 @@ Date: 30. 12. 2026
   Changes:
     - A Linox icon has been added to the icons for the Fluid Elevator and Cargo Elevator.
     - Some AI-generated images have been replaced. Thanks to "Alaine Moivurg" and "Talandar."
+    - The pump can be upgraded to a turbo pump.
 
   Bugfixes:
     - Fixed an issue where placement restrictions for certain buildings were not functioning correctly.

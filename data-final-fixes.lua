@@ -201,3 +201,6 @@ data.raw["lab"]["linox-building_linox-supercomputer"].inputs =
   "linox-item_neodymium-data-card",
   "linox-item_erbium-data-card",
 }
+
+data.raw["beacon"]["linox-building_erbium-beacon"].collision_mask = table.deepcopy(data.raw["beacon"]["beacon"].collision_mask)
+data.raw["pump"]["linox-building_turbo-pump"].collision_mask = table.deepcopy(data.raw["pump"]["pump"].collision_mask)
