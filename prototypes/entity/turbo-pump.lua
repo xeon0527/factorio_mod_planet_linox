@@ -55,7 +55,7 @@ local recipe = {
     {type = "item", name = "pipe", amount = 5},
     {type = "item", name = "tungsten-carbide", amount = 2},
     {type = "item", name = "tungsten-gear-wheel", amount = 5},
-    {type = "item", name = "samarium", amount = 1},
+    {type = "item", name = "samarium", amount = 5},
   },
   
   results = {{type="item", name="linox-building_turbo-pump", amount=1}}

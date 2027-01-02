@@ -44,6 +44,7 @@ data:extend {
       drain = "50kW",
       emissions_per_minute = { pollution = 4 }
     },
+    heating_energy = "100kW",
     use_mirroring = true,
 
     circuit_wire_max_distance = 10,
@@ -172,6 +173,7 @@ data:extend {
       {type = "item", name = "tungsten-plate", amount = 10},
       {type = "item", name = "tungsten-gear-wheel", amount = 10},
       {type = "item", name = "tungsten-stick", amount = 10},
+      {type = "item", name = "rare-earth-powder", amount = 5},
     },
     
     results = {{type = "item", name = "linox-building_chemical-tank", amount = 1}}

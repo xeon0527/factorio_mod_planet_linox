@@ -43,6 +43,7 @@ data:extend {
       drain = "250kW",
     },
     energy_usage = "1000kW",
+    heating_energy = "100kW",
     researching_speed = 5,
 
     inputs =

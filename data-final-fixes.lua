@@ -8,6 +8,7 @@ local function _generate_outlet_recipe()
         {
           type = "recipe",
           name = fluid.name.."-outlet",
+          localised_name = {"recipe-name.linox-recipe_wastewater-discharge"},
           categories = {"linox-recipe-category_outlet"},
           enabled = true,
           hidden_in_factoriopedia = true,

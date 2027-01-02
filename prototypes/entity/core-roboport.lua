@@ -83,6 +83,7 @@ data:extend({
       usage_priority = "secondary-input"
     },
     energy_usage = "1MW",
+    heating_energy = "300kW",
     flags = {
       "placeable-player",
       "player-creation"
@@ -191,6 +192,7 @@ local recipe = {
     {type = "item", name = "tungsten-gear-wheel", amount = 25},
     {type = "item", name = "advanced-circuit", amount = 25},
     {type = "item", name = "tungsten-carbide", amount = 10},
+    {type = "item", name = "rare-earth-powder", amount = 5},
   },
   
   results = {{type="item", name="linox-building_core-roboport", amount=1}},

@@ -40,6 +40,7 @@ data:extend {
       drain = "150kW",
       emissions_per_minute = { pollution = 4 }
     },
+    heating_energy = "100kW",
 
     circuit_wire_max_distance = 10,
     circuit_connector = circuit_connector_definitions["assembling-machine"],
@@ -122,6 +123,7 @@ data:extend {
       {type = "item", name = "steel-plate", amount = 10},
       {type = "item", name = "tungsten-gear-wheel", amount = 10},
       {type = "item", name = "tungsten-stick", amount = 10},
+      {type = "item", name = "rare-earth-powder", amount = 5},
     },
     
     results = {{type="item", name="linox-building_sintering-machine", amount=1}}

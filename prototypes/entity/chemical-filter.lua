@@ -36,6 +36,7 @@ data:extend {
       drain = "50kW",
     },
     energy_usage = "700kW",
+    heating_energy = "100kW",
 
     impact_category = "metal-large",
 

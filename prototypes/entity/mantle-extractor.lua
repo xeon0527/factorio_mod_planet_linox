@@ -35,7 +35,7 @@ if not settings.startup["linox-settings_hard-mode_disable-mantle-extractor"].val
       crafting_categories = {"linox-recipe-category_mantle-extractor"},
 
       tile_buildability_rules = nil,
-      energy_usage = "20MW",
+      energy_usage = "25MW",
       vector_to_place_result = { 0, -5.85 },
 
       fixed_recipe = "linox-recipe_mantle-extractor_lava",
@@ -162,8 +162,8 @@ if not settings.startup["linox-settings_hard-mode_disable-mantle-extractor"].val
       {
         type = "electric",
         usage_priority = "secondary-input",
-        emissions_per_minute = { pollution = 350 },
-        drain = "5MW",
+        emissions_per_minute = { pollution = 500 },
+        drain = "25MW",
       },
     }
   }

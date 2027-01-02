@@ -70,7 +70,7 @@ data:extend {
       type = "electric",
       usage_priority = "secondary-input",
       drain = "10kW",
-      emissions_per_minute = { pollution = 25 },
+      emissions_per_minute = { pollution = 100 },
     },
     energy_usage = "490kW",
     tile_width = 1,

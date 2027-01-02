@@ -1,4 +1,19 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.9.3
+Date: 2. 1. 2027
+  Changes:
+    - Fixed an issue where the Emergency Escape Shuttle UI title was not localized. (Thanks to derneder!)
+
+  Bugfixes:
+    - Fixed a missing recipe name string displayed in the Outlet.
+
+  Balancing:
+    - All Linox buildings, except the Mantle Extractor, Huge Heat Exchanger, and Outlet, now freeze on cold surfaces.
+    - Significantly increased the power consumption and pollution emissions of the Mantle Extractor.
+    - Increased the pollution emissions of the Outlet.
+    - Significantly increased the recipe ingredient requirements for Linox specialty products, making it much harder to improve their quality.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.9.2
 Date: 30. 12. 2026
   Changes:

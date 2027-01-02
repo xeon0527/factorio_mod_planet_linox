@@ -60,7 +60,9 @@ data:extend {
     ingredients =
     {
       {type = "item", name = "construction-robot", amount = 1},
-      {type = "item", name = "samarium", amount = 1}
+      {type = "item", name = "samarium", amount = 10},
+      {type = "item", name = "rare-earth-powder", amount = 5},
+      {type = "item", name = "tungsten-carbide", amount = 2},
     },
     results = {{type="item", name="linox_samarium-construction-robot", amount=1}}
   },

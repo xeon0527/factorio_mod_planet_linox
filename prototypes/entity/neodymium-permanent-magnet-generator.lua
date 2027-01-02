@@ -31,6 +31,7 @@ data:extend {
     scale_fluid_usage = true,
     max_power_output = "250MW",
     fluid_usage_per_tick = 43,
+    heating_energy = "50kW",
 
     collision_box = {  { -(width/2-0.25), -(length/2-0.9) }, { (width/2-0.25), (length/2-0.9) } },
     selection_box =  {  { -width/2, -(length/2-0.5) }, { width/2, (length/2-0.5) } },

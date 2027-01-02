@@ -60,8 +60,10 @@ data:extend {
     energy_required = 15,
     ingredients =
     {
-      {type = "item", name = "beacon", amount = 1},
-      {type = "item", name = "erbium-powder", amount = 2},
+      {type = "item", name = "beacon", amount = 2},
+      {type = "item", name = "erbium-powder", amount = 10},
+      {type = "item", name = "rare-earth-powder", amount = 5},
+      {type = "item", name = "dysprosium-powder", amount = 2},
     },
     
     results = {{type="item", name="linox-building_erbium-beacon", amount=1}}

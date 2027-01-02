@@ -40,6 +40,7 @@ data:extend {
       usage_priority = "secondary-input",
       drain = "25kW"--"1kW"
     },
+    heating_energy = "50kW",
     extension_speed = 0.3,--0.1,
     rotation_speed = 0.12,--0.04,
     filter_count = 5,
@@ -175,8 +176,8 @@ data:extend {
     {
       {type = "item", name = "tungsten-gear-wheel", amount = 15},
       {type = "item", name = "tungsten-stick", amount = 5},
-      {type = "item", name = "processing-unit", amount = 3},
-      {type = "item", name = "neodymium-permanent-magnet", amount = 1},
+      {type = "item", name = "processing-unit", amount = 5},
+      {type = "item", name = "neodymium-permanent-magnet", amount = 3},
       {type = "item", name = "stack-inserter", amount = 1}
     },
     results = {{type="item", name="linox-building_neodymium-stack-inserter", amount=1}}
